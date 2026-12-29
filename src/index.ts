@@ -1,4 +1,4 @@
-import { db } from "./db/index";
+import { db } from "@/db/index";
 
 const main = async () => {
 	try {
